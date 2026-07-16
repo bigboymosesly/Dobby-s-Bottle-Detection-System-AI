@@ -27,7 +27,7 @@ Open the terminal and input the command
 
 then, open the docker using ".docker/run.sh", after that, you drag the bottle image that you want identify and than from there you go to your donwloads folder and place it in any of the 5 classes subfolder of "test", afterwards input the command 
 
-"imagenet.py --model=$NET/resnet18.onnx --input_blob=input_0 --output_blob=output_0 --labels=$DATASET/labels.txt $DATASET/test/(Class that you wish to identify said image with)/(Image of your choice).jpg $DATASET/test/labels.txt/output.jpg
+"imagenet.py --model=$NET/resnet18.onnx --input_blob=input_0 --output_blob=output_0 --labels=$DATASET/labels.txt $DATASET/test/(Class that you wish to identify said image with)/(Image of your choice).jpg $DATASET/test/output.jpg
 
 ,wait and then the finsiehd result should appear inside of your terminal. If you wish to see the physical image with the percentage of the class you choose to identify, go to the output file that you created in the data set under the classes.
 
