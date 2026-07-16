@@ -33,4 +33,4 @@ then, open the docker using ".docker/run.sh", after that, you drag the bottle im
 
 ### Video
 
-video explanition: 
+video explanition: https://drive.google.com/file/d/1JALNmV20k5BxF12PwqGF7_vxfxKyXXmy/view?usp=sharing
