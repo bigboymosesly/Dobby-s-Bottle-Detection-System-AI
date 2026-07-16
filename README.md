@@ -1,5 +1,5 @@
 # Dobby-s-Bottle-Detection-System-AI
-Dobby AI
+## Dobby AI
 
 
 Dobby is an AI that uses a classification system to tell the difference between different kinds of bottles. There is around 5,000 images in each individual class 
@@ -14,12 +14,12 @@ Class 3: Water_Bottle
 
 Class 4: Wine_Bottle
 
-The Algorithm
+### The Algorithm
 
 
 The algorithm works by training the AI and telling it what kind of bottle was being displayed in the image. Inside of the bottle images it would feature different kinds of backgrounds so the AI could learn how to pick them out no matter what scenario they were in. This is so the AI doesn't confuse the bottles with anything else inside of the picture you tell it to classify
 
-How to Run This Project
+### How to Run This Project
 
 Open the terminal and input the command 
 
@@ -31,6 +31,6 @@ then, open the docker using ".docker/run.sh", after that, you drag the bottle im
 
 ,wait and then the finsiehd result should appear inside of your terminal. If you wish to see the physical image with the percentage of the class you choose to identify go to the output file that you created in the data set under the classes.
 
-Video
+### Video
 
 video explanition: 
